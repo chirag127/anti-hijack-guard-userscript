@@ -24,6 +24,24 @@ Open the Tampermonkey/Violentmonkey/ScriptCat menu (puzzle-piece icon → this s
 |---|---|
 | `Anti-hijack: ON/OFF on <host> — click to toggle` | Disables the script on the current host only. Setting persists via `GM_setValue` and is per-hostname. Reloads the page. |
 
+## Check
+
+No build or dependencies. Syntax check:
+
+```sh
+node --check anti-hijack-guard.user.js && echo OK
+```
+
+There is no automated test. Test by hand on a page that blocks right-click.
+
+## Project layout
+
+| Path | Purpose |
+|---|---|
+| `anti-hijack-guard.user.js` | The whole userscript, with metadata block. |
+| `okf/` | OKF v0.3 knowledge bundle (architecture, commands, decisions). |
+| `LICENSE` | MIT license. |
+
 ## Known limitations
 
 - **CSS `user-select: none`** — this script does not touch CSS. If a site uses CSS to block selection, add a per-site style override in your Stylus/Stylish extension.
