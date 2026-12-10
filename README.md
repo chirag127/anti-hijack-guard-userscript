@@ -2,7 +2,7 @@
 
 # anti-hijack-guard
 
-[⭐ Star this Repo ⭐](https://github.com/chirag127/userscripts)
+[⭐ Star this Repo ⭐](https://github.com/chirag127/anti-hijack-guard-userscript)
 
 Restores right-click, text selection, copy/cut, drag, and keyboard shortcuts on pages that block them.
 
@@ -50,4 +50,4 @@ There is no automated test. Test by hand on a page that blocks right-click.
 
 ## License
 
-MIT. See [LICENSE](../../LICENSE).
+MIT. See [LICENSE](LICENSE).
